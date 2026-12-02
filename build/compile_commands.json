@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/andrew/Sandbox/adventofcode/build",
+  "command": "/usr/bin/cc -Daoc_EXPORTS -I/Users/andrew/Sandbox/adventofcode/include -std=gnu17 -arch arm64 -fPIC -o CMakeFiles/aoc.dir/lib/file_parser.c.o -c /Users/andrew/Sandbox/adventofcode/lib/file_parser.c",
+  "file": "/Users/andrew/Sandbox/adventofcode/lib/file_parser.c",
+  "output": "CMakeFiles/aoc.dir/lib/file_parser.c.o"
+},
+{
+  "directory": "/Users/andrew/Sandbox/adventofcode/build",
+  "command": "/usr/bin/cc -Daoc_EXPORTS -I/Users/andrew/Sandbox/adventofcode/include -std=gnu17 -arch arm64 -fPIC -o CMakeFiles/aoc.dir/lib/unique_linked_list.c.o -c /Users/andrew/Sandbox/adventofcode/lib/unique_linked_list.c",
+  "file": "/Users/andrew/Sandbox/adventofcode/lib/unique_linked_list.c",
+  "output": "CMakeFiles/aoc.dir/lib/unique_linked_list.c.o"
+},
+{
+  "directory": "/Users/andrew/Sandbox/adventofcode/build",
+  "command": "/usr/bin/cc  -I/Users/andrew/Sandbox/adventofcode/include -std=gnu17 -arch arm64 -o CMakeFiles/day1.dir/src/day1.c.o -c /Users/andrew/Sandbox/adventofcode/src/day1.c",
+  "file": "/Users/andrew/Sandbox/adventofcode/src/day1.c",
+  "output": "CMakeFiles/day1.dir/src/day1.c.o"
+}
+]
