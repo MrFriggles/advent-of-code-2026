@@ -1,1 +1,0 @@
-/usr/bin/cc  -arch arm64 -dynamiclib -Wl,-headerpad_max_install_names -o libaoc.dylib -install_name @rpath/libaoc.dylib CMakeFiles/aoc.dir/lib/file_parser.c.o CMakeFiles/aoc.dir/lib/unique_linked_list.c.o

@@ -1,4 +1,0 @@
-/Users/andrew/Sandbox/adventofcode/build/CMakeFiles/aoc.dir
-/Users/andrew/Sandbox/adventofcode/build/CMakeFiles/day1.dir
-/Users/andrew/Sandbox/adventofcode/build/CMakeFiles/edit_cache.dir
-/Users/andrew/Sandbox/adventofcode/build/CMakeFiles/rebuild_cache.dir
